@@ -7,23 +7,30 @@ author_profile: true
 
 ---
 
-## Demonstration
 
-Introduction to Practical Statistics (STAT0004)
+Teaching Experience
+------
 
-Introductory Statistical Methods (STAT0022)
+### Teaching
 
-Statistical Computing (STAT0030)
++ Introduction to Health Economics – MSc Modelling for Global Health, University of Oxford (Advanced Statistical Methods in Health Economic Evaluations)
++ Microeconomics – Opportunity Oxford, University of Oxford
 
-Mathematics and Statistics (COMP0011)
+### Supervision
 
++ Oxford MS Applied Digital Health Cohort 2026: *Feature Development in a Care Pathway Environmental Sustainability Modelling Tool*
 
-## Marking
+### Demonstrating
 
-Introduction to Probability and Statistics (STAT0002)
++ Introduction to Practical Statistics (STAT0004)
++ Introductory Statistical Methods (STAT0022)
++ Statistical Computing (STAT0030)
++ Mathematics and Statistics (COMP0011)
 
-Further Probability and Statistics (STAT0003)
+### Marking
 
-Probability and Inference / Probability and Statistics II (STAT0005)
++ Introduction to Probability and Statistics (STAT0002)
++ Further Probability and Statistics (STAT0003)
++ Probability and Inference / Probability and Statistics II (STAT0005)
++ Introductory Statistical Methods (STAT0022)
 
-Introductory Statistical Methods (STAT0022)
