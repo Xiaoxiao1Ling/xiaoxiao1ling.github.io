@@ -7,11 +7,17 @@ redirect_from:
   - /resume
 ---
 
+### Methodology
+
 **Ling, X.**, Gabrio, A., & Baio, G. (2025). [Bayesian cost-effectiveness analysis using individual-level data is sensitive to the choice of Uniform priors on the standard deviations for costs in Log-Normal models](https://link.springer.com/article/10.1007/s40273-025-01511-1?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=oa_20250812&utm_content=10.1007%2Fs40273-025-01511-1). *PhamarcoEconomics*. 
 
 Jin, H., Tappenden, P., **Ling, X.**, Robinson, S. and Byford, S., (2023). [A systematic review of whole disease models for informing healthcare resource allocation decisions](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0291366). *Plos one*, 18(9).
 
 **Ling, X.**, Gabrio, A., Mason, A., & Baio, G. (2022). [A scoping review of item-level missing data in within-trial cost-effectiveness analysis](https://www.sciencedirect.com/science/article/pii/S1098301522001115). *Value in Health*, 25(9), 1654-1662.
+
+### Applied research
+
+Sugavanam, T., Parsons, V., Ling, X., Stagg, A., Madan, I., Petrou, S., ... & Ray, D. W. (2026). [Prevalence and associated burden of shift work disorder (SWD) in healthcare shift workers in the UK National Health Service (NHS): a cross-sectional survey](https://bmjopen.bmj.com/content/16/11/e118265.abstract). *BMJ open*, 16(11), e118265.
 
 Heslin, M., Jin, H., Trevillion, K., **Ling, X.**, Nath, S., Barrett, B., ... & Byford, S. (2022). [Cost-effectiveness of screening tools for identifying depression in early pregnancy: a decision tree model](https://link.springer.com/article/10.1186/s12913-022-08115-x). *BMC health services research*, 22(1), 1-17.
 
