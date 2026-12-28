@@ -18,7 +18,7 @@ Teaching Experience
 
 ### Supervision
 
-+ Oxford MS Applied Digital Health Cohort 2026: *Feature Development in a Care Pathway Environmental Sustainability Modelling Tool*
++ Oxford MSc Applied Digital Health Cohort 2026: *Feature Development in a Care Pathway Environmental Sustainability Modelling Tool*
 
 ### Demonstrating
 
